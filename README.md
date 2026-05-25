@@ -10,11 +10,14 @@ This is a Podman-native container project using pods and Kubernetes YAML export.
 - Shared pod networking
 - Kubernetes YAML generated using Podman
 
-## Run Project
+## one command to Run Project
 
 ```bash
 podman play kube webpod.yaml
 
+## one command to stop projec
+```bash
+podman play kube --down webpod.yaml
 
 Access
 
@@ -24,7 +27,4 @@ Tech
 Podman (rootless containers)
 Pods
 Kubernetes YAML export (Podman generate kube)
-
-Save and exit.
-
 ---
